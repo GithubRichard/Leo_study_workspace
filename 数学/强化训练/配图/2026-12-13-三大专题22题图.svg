@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="235" viewBox="0 0 640 235">
+<rect width="100%" height="100%" fill="white"/>
+<g fill="none" stroke="#16334d" stroke-width="2">
+<g stroke="#afc5ce" stroke-width="0.8">
+<path d="M20 12v210" />
+<path d="M50 12v210" />
+<path d="M80 12v210" />
+<path d="M110 12v210" />
+<path d="M140 12v210" />
+<path d="M170 12v210" />
+<path d="M200 12v210" />
+<path d="M230 12v210" />
+<path d="M260 12v210" />
+<path d="M290 12v210" />
+<path d="M320 12v210" />
+<path d="M350 12v210" />
+<path d="M380 12v210" />
+<path d="M410 12v210" />
+<path d="M440 12v210" />
+<path d="M470 12v210" />
+<path d="M500 12v210" />
+<path d="M530 12v210" />
+<path d="M560 12v210" />
+<path d="M590 12v210" />
+<path d="M620 12v210" />
+<path d="M20 12h600" />
+<path d="M20 42h600" />
+<path d="M20 72h600" />
+<path d="M20 102h600" />
+<path d="M20 132h600" />
+<path d="M20 162h600" />
+<path d="M20 192h600" />
+<path d="M20 222h600" />
+</g>
+<path d="M20 192H620" />
+<path d="M230 192l60 -120 120 120" />
+<text x="285" y="66" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">A</text>
+<text x="223" y="211" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">B</text>
+<text x="405" y="211" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">C</text>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="235" height="225" viewBox="0 0 235 225">
+<rect width="100%" height="100%" fill="white"/>
+<g fill="none" stroke="#16334d" stroke-width="2">
+<path d="M30 195V35L150 195Z M30 183H42V195 M25 75H35" />
+<text x="13" y="211" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">A</text>
+<text x="144" y="214" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">B</text>
+<text x="10" y="35" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">C</text>
+<text x="10" y="80" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">P</text>
+<text x="83" y="212" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">3</text>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="243" height="206" viewBox="0 0 243 206">
+<rect width="100%" height="100%" fill="white"/>
+<g fill="none" stroke="#16334d" stroke-width="2">
+<path d="M25 32V192" />
+<path d="M105 32V192" />
+<path d="M145 32V192" />
+<path d="M185 32V192" />
+<path d="M225 32V192" />
+<path d="M25 32H225" />
+<path d="M25 112H225" />
+<path d="M25 152H225" />
+<path d="M25 192H225" />
+<text x="58" y="76" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">a²</text>
+<text x="157" y="140" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">b²</text>
+<text x="61" y="22" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">a</text>
+<text x="121" y="22" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">b</text>
+<text x="161" y="22" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">b</text>
+<text x="201" y="22" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">b</text>
+<text x="5" y="76" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">a</text>
+<text x="5" y="136" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">b</text>
+<text x="5" y="176" fill="#16334d" stroke="none" font-family="serif" font-style="italic" font-size="17">b</text>
+</g>
+</svg>
