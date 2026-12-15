@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="179" viewBox="0 0 201 179"><path d="M79 125 A24 24 0 0 1 127 125" stroke="#374855" fill="none"/>
+<polyline fill="none" stroke="#192c3e" stroke-width="1.5" points="19,18 181,18 181,125 19,125 19,18"/>
+<polyline fill="none" stroke="#192c3e" stroke-width="1.5" points="19,54.5 88.4,42.3 103,125 19,54.5"/>
+<polyline fill="none" stroke="#192c3e" stroke-width="1.5" points="19,18 19,54.5"/>
+<polyline fill="none" stroke="#192c3e" stroke-width="1.5" points="103,125 181,125"/>
+<text x="7" y="15" font-family="DejaVu Serif" font-size="15" font-style="italic">A</text>
+<text x="6" y="143" font-family="DejaVu Serif" font-size="15" font-style="italic">B</text>
+<text x="180" y="143" font-family="DejaVu Serif" font-size="15" font-style="italic">C</text>
+<text x="181" y="15" font-family="DejaVu Serif" font-size="15" font-style="italic">D</text>
+<text x="4" y="56" font-family="DejaVu Serif" font-size="15" font-style="italic">E</text>
+<text x="99" y="143" font-family="DejaVu Serif" font-size="15" font-style="italic">P</text>
+<text x="81" y="37" font-family="DejaVu Serif" font-size="15" font-style="italic">B′</text>
+<text x="82" y="100" font-family="DejaVu Serif" font-size="15" font-style="italic">1</text>
+<text x="117" y="116" font-family="DejaVu Serif" font-size="15" font-style="italic">2</text>
+<text x="65" y="118" font-family="DejaVu Serif" font-size="15" font-style="italic">3</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="187" viewBox="0 0 170 187"><path d="M55 33h105v105H55Z M10 138h45v45H10Z" fill="#adb9c1"/><g font-size="14" font-family="Noto Sans CJK SC"><text x="18" y="91">鱼塘</text><text x="93" y="166">鱼塘</text></g>
+<polyline fill="none" stroke="#192c3e" stroke-width="1.5" points="10,33 160,33 160,183 10,183 10,33"/>
+<polyline fill="none" stroke="#192c3e" stroke-width="1.5" points="55,33 55,183"/>
+<polyline fill="none" stroke="#192c3e" stroke-width="1.5" points="10,138 160,138"/>
+<polyline fill="none" stroke="#192c3e" stroke-width="1.5" points="10,29 10,21 160,21 160,29"/>
+<polyline fill="none" stroke="#192c3e" stroke-width="1.5" points="55,17 55,26"/>
+<text x="104" y="15" font-family="DejaVu Serif" font-size="15" font-style="italic">a</text>
+<text x="28" y="15" font-family="DejaVu Serif" font-size="15" font-style="italic">b</text>
+</svg>
