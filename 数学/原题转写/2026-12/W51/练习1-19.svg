@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="100" viewBox="0 0 320 100">
+<polyline points="6,76 314,76" stroke="#182f43" stroke-width="1.65" fill="none"/>
+<polyline points="108,76 143,17 198,76" stroke="#182f43" stroke-width="1.65" fill="none"/>
+<text x="138" y="14" font-size="15" font-style="italic" font-family="DejaVu Serif">A</text>
+<text x="98" y="94" font-size="15" font-style="italic" font-family="DejaVu Serif">B</text>
+<text x="198" y="94" font-size="15" font-style="italic" font-family="DejaVu Serif">C</text>
+</svg>

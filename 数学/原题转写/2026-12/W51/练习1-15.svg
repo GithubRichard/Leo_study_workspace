@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="135" viewBox="0 0 210 135">
+<polyline points="15,112 60,16 60,112 156,112 60,67" stroke="#182f43" stroke-width="1.65" fill="none"/>
+<polyline points="60,16 156,112" stroke="#182f43" stroke-width="1.65" fill="none"/>
+<polyline points="15,112 60,112" stroke="#182f43" stroke-width="1.65" fill="none"/>
+<polyline points="52,112 52,104 60,104" stroke="#182f43" stroke-width="1.65" fill="none"/>
+<text x="3" y="124" font-size="15" font-style="italic" font-family="DejaVu Serif">A</text>
+<text x="54" y="13" font-size="15" font-style="italic" font-family="DejaVu Serif">B</text>
+<text x="54" y="129" font-size="15" font-style="italic" font-family="DejaVu Serif">C</text>
+<text x="39" y="67" font-size="15" font-style="italic" font-family="DejaVu Serif">A′</text>
+<text x="160" y="117" font-size="15" font-style="italic" font-family="DejaVu Serif">B′</text>
+</svg>
